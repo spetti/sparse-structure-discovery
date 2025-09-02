@@ -1,0 +1,7 @@
+- Missing data: unexpected NaN/inf in fitness columns skew normalization and factorization; mitigate by validating finiteness and optionally masking.
+- Correlated conditions: highly colinear phenotypes can reduce identifiability; mitigate with rotation tests and sensitivity across `λ_w, λ_M` grids.
+- Neutral removal errors: barcode type mismatches (string/int) can leave neutrals in; mitigate by dual-typed matching and explicit count checks.
+- Global σ near zero: low variance after filtering leads to unstable scaling; abort early with a clear error.
+- Overfitting K: too many modules inflate variance explained; mitigate by SVD-based elbow and cross-rotation stability.
+- Reproducibility: stochastic rotations and Lasso paths vary by seed; mitigate by fixing seeds and averaging over multiple rotations.
+- Performance: large grids over `λ` values are slow; mitigate by coarse-to-fine search and caching intermediate results.

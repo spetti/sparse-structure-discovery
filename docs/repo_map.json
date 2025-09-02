@@ -1,0 +1,43 @@
+{
+  "packages": [
+    "SSD",
+    "QTL",
+    "scripts"
+  ],
+  "modules": [
+    "QTL/RUN_joint_qtl_mapping.py",
+    "QTL/joint_qtl_mapping.py",
+    "QTL/utils/call_glmnet.py",
+    "QTL/utils/get_orf.py",
+    "QTL/utils/localize.py",
+    "SSD/factorizer_examples.py",
+    "SSD/utils/factorizer.py",
+    "SSD/utils/ssd.py",
+    "scripts/prepare_F.py"
+  ],
+  "notebooks": [
+    "QTL/ci_to_orfs_and_annotations.ipynb",
+    "QTL/process_BBQ_data.ipynb",
+    "SSD/Example.ipynb",
+    "SSD/bbq_figures.ipynb",
+    "SSD/genotoxin_figures.ipynb",
+    "SSD/hub_synthetic_figures.ipynb",
+    "SSD/independent_synthetic_figures.ipynb",
+    "SSD/kinsler_figures.ipynb"
+  ],
+  "entry_points": [
+    "SSD/factorizer_examples.py",
+    "QTL/RUN_joint_qtl_mapping.py",
+    "scripts/prepare_F.py"
+  ],
+  "notable_functions": [
+    "SSD/utils/ssd.py:run_factorizer_regularized_range",
+    "SSD/utils/ssd.py:optimize",
+    "SSD/utils/ssd.py:optimize_M",
+    "SSD/utils/ssd.py:optimize_W",
+    "SSD/utils/factorizer.py:factorizer",
+    "SSD/utils/factorizer.py:factorizer.factorize_regularized_range",
+    "SSD/utils/factorizer.py:factorizer.svd",
+    "SSD/utils/factorizer.py:factorizer.init_with_F"
+  ]
+}
