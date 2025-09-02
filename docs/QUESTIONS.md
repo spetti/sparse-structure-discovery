@@ -1,0 +1,7 @@
+- Confirm neutral barcode list: `[463, 499, 517, 526, 559, 561, 638, 713, 717, 765, 512, 6265]` (int IDs; compare as strings if needed).
+- Confirm phenotype columns are exactly the 12 numeric columns detected in `data/inputnotnormkara.csv` (order preserved as in file).
+- OK to set barcode as string index in outputs (preserves leading zeros if any)?
+- Global normalization: use single standard deviation over all entries of `F_unnormalized` before SSD/rotation tests.
+- Rotation tests: average results over 3–5 random orthogonal rotations (both environments and loci). Target counts and seeds?
+- SSD grid: acceptable log-spaced ranges for `λ_w` and `λ_M` (defaults similar to examples in `SSD/factorizer_examples.py`)?
+- Output locations/names: keep under `data/processed/` and `results/ssd/` (new) for factorization results and plots?
